@@ -1,4 +1,4 @@
-### Hi, I'm Saksham 👋
+### Hi, I'm Saksham !
 
 I am currently working on Linux systems, ARM64 hardware bring-up, build/CI automation, and on-device AI.
 
