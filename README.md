@@ -17,4 +17,4 @@ ggml-hexagon, GGUF tooling · shell, Python, C++
 - **Pad 7 keyboard on custom ROMs** ([xiaomi-keyboard-fix](https://github.com/saksham-991/xiaomi-keyboard-fix)) — uke hardware validation for JohnnyFFM's MiAuth fix, arrow-key IDC fix shipped upstream in v3.1, root-caused two 100%-CPU bugs fixed in v3.1.1/v3.1.2, and the All-in-One Magisk module that packages it all (reproducible build from source).
 - **CI packaging experiments** — Deepin desktop rebuilt for Fedora 44 aarch64 on ARM runners ([deepin-f44-arm64](https://github.com/saksham-991/deepin-f44-arm64)); HyperOS dock-mode script ([xiaomi-pad-7-tv-mode](https://github.com/saksham-991/xiaomi-pad-7-tv-mode)).
 
-Open to Embedded Linux / BSP roles. Contact via GitHub, or sakshamsaxena991@gmail.com.
+Contact via GitHub, or sakshamsaxena991@gmail.com.
