@@ -1,20 +1,18 @@
 ### Saksham
 
-Embedded Linux engineer working on ARM64 bring-up: kernel and platform
-integration, graphics/audio stacks, system image build pipelines, and
-on-device AI on Qualcomm Hexagon NPUs. Based in India, hardware-first —
-most of my work starts on a real device and ends in a reproducible build
-someone else can flash.
+I work on Linux for ARM64 devices — system images, hardware bring-up
+glue, and on-device AI. Most projects here were built and tested on a
+Xiaomi Pad 7 (SM7675) first, then turned into scripts and CI that can
+be rerun from a clean checkout.
 
-**Skills:** Linux kernel & drivers · ARM64 / Snapdragon BSP · DRM/Wayland,
-ALSA/UCM, VA-API · RPM packaging & GitHub Actions CI · llama.cpp /
-ggml-hexagon, GGUF tooling · shell, Python, C++
+**Skills:** Linux, ARM64, RPM packaging, GitHub Actions, Python, shell,
+C++, graphics/audio stacks, llama.cpp
 
 #### Selected work
 
-- **Fedora on SM7675 tablets** ([uke-fedora](https://github.com/saksham-991/uke-fedora)) — CI image pipeline (ARM GitHub runners, Hyprland/KDE overlays, offline bundles, Hexagon runtime packaging) on MCC45TR's Senemos kernel stack and linuxgamer's Fedora builder; keyboard firmware/auth wiring for the Focus Keyboard.
-- **On-device LLM on Hexagon** ([hexagon-v73-npu-llm](https://github.com/saksham-991/hexagon-v73-npu-llm)) — Termux chat stack on HTP0 with HMX, plus a lazy weight-streaming prototype for ggml-hexagon ([stream-weights branch](https://github.com/saksham-991/llama.cpp/tree/stream-weights): deferred rpcmem allocation, file-backed repopulation, chunked eviction under fixed RAM).
-- **Pad 7 keyboard on custom ROMs** ([xiaomi-keyboard-fix](https://github.com/saksham-991/xiaomi-keyboard-fix)) — uke hardware validation for JohnnyFFM's MiAuth fix, arrow-key IDC fix shipped upstream in v3.1, root-caused two 100%-CPU bugs fixed in v3.1.1/v3.1.2, and the All-in-One Magisk module that packages it all (reproducible build from source).
-- **CI packaging experiments** — Deepin desktop rebuilt for Fedora 44 aarch64 on ARM runners ([deepin-f44-arm64](https://github.com/saksham-991/deepin-f44-arm64)); HyperOS dock-mode script ([xiaomi-pad-7-tv-mode](https://github.com/saksham-991/xiaomi-pad-7-tv-mode)).
+- **Fedora on SM7675 tablets** ([uke-fedora](https://github.com/saksham-991/uke-fedora)) — CI image pipeline, desktop overlays and Hexagon runtime packaging for the Pad 7 / POCO Pad X1, on top of the Senemos kernel (MCC45TR) and Fedora builder (linuxgamer).
+- **Local LLM on Hexagon NPU** ([hexagon-v73-npu-llm](https://github.com/saksham-991/hexagon-v73-npu-llm)) — chat stack in Termux using llama.cpp's Hexagon backend, plus a weight-streaming prototype branch for ggml-hexagon.
+- **Pad 7 keyboard fix** ([xiaomi-keyboard-fix](https://github.com/saksham-991/xiaomi-keyboard-fix)) — testing and field fixes for JohnnyFFM's MiAuth keyboard fix on uke hardware: arrow-key IDC fix (upstream v3.1), reports that led to the two 100%-CPU fixes (v3.1.1/v3.1.2), and the All-in-One Magisk module, which now builds reproducibly from source.
+- **Other device/CI work** — Deepin desktop rebuilt for Fedora 44 aarch64 on ARM runners ([deepin-f44-arm64](https://github.com/saksham-991/deepin-f44-arm64)) and a HyperOS dock-mode script for USB-C displays ([xiaomi-pad-7-tv-mode](https://github.com/saksham-991/xiaomi-pad-7-tv-mode)).
 
 Contact via GitHub, or sakshamsaxena991@gmail.com.
