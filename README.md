@@ -1,6 +1,6 @@
 <p align="left">
   <a href="https://github.com/saksham-991/googlebookos-uke">
-    <img alt="Saksham — Currently working on ARM64 Devices: Xiaomi Pad 7 (SM7675) / POCO Pad X1, Fedora & GooglebookOS images (DSU, no flashing), hardware bring-up on pre-existing ports, local LLM inference on Hexagon NPU, scripts & CI automation from a clean checkout" width="880" src="assets/about.png?v=2" />
+    <img alt="Saksham — Currently working on ARM64 Devices: Xiaomi Pad 7 (SM7675) / POCO Pad X1, Fedora & GooglebookOS images (DSU, no flashing), hardware bring-up on pre-existing ports, local LLM inference on Hexagon NPU, scripts & CI automation from a clean checkout" width="880" src="assets/about.png?v=3" />
   </a>
 </p>
 
