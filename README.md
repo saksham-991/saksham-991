@@ -1,12 +1,3 @@
-# Hi ! I'm Saksham !
-<p align="center">
-  Porting Linux for ARM64 — Xiaomi Pad 7 (SM7675) / POCO Pad X1<br/>
-  Fedora & GooglebookOS system images (DSU) · hardware bring-up<br/>
-  Local LLM inference on Hexagon NPU · scripts & CI from a clean checkout
-</p>
-
-![](https://github-readme-stats.shion.dev/api?username=saksham-991&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-
 ![](https://streak-stats.demolab.com/?user=saksham-991&theme=dark&hide_border=false)<br/>
 
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=saksham-991&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
