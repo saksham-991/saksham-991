@@ -1,9 +1,7 @@
 
 # About Me:
-I'm currently porting Linux for ARM64 devices — specifically Xiaomi Pad 7 (SM7675) / POCO Pad X1 work: Fedora and GooglebookOS system images DSU<br>Hardware bring-up in existing ports<br>And local LLM inference on the Hexagon NPU <br>Also Automating Scripts and CI you can rerun from a clean checkout
+I'm currently porting Linux for ARM64 devices — specifically Xiaomi Pad 7 (SM7675) / POCO Pad X1 work: Fedora and GooglebookOS system images DSU<br>Hardware bring-up in existing ports<br>And local LLM inference on the Hexagon NPU <br>Also Automating Scripts and CI you can rerun from a clean checkout.
 
-
-# GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=saksham-991&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=saksham-991&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=saksham-991&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
