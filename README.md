@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://github.com/saksham-991/googlebookos-uke">
+    <img alt="Saksham — ARM64 Linux porter: Xiaomi Pad 7 (SM7675) / POCO Pad X1, Fedora & GooglebookOS images (DSU, no flashing), hardware bring-up, local LLM inference on Hexagon NPU, scripts & CI rerunnable from a clean checkout" width="880" src="assets/about.png" />
+  </a>
+</p>
+
 ![](https://streak-stats.demolab.com/?user=saksham-991&theme=dark&hide_border=false)<br/>
 
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=saksham-991&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
